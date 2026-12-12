@@ -1,0 +1,14 @@
+inputSet:
+  name: Build_uppara1989harikrishna_code_python_cloudrun_app_1797040488759-pr-trigger-input-set
+  identifier: Build_uppara1989harikrishna_code_python_cloudrun_app_1797040488759prtriggerinputset
+  orgIdentifier: default
+  projectIdentifier: Python_Cloud_Run
+  pipeline:
+    identifier: Build_uppara1989harikrishna_code_python_cloudrun_app_1797040488759
+    properties:
+      ci:
+        codebase:
+          build:
+            type: PR
+            spec:
+              number: <+trigger.prNumber>
