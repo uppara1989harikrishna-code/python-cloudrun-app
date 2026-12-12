@@ -38,7 +38,12 @@ pipeline:
                     shell: Sh
                     command: |-
                       ls -ltr 
+                      echo "checking the long list files"
                       df -h
+                      echo "checking the disk space""
                       free -m 
+                      echo "checking the free space for all the files"
                       uname -a 
+                      echo "Kernal version"
                       tree
+                      echo "list out the directory and files"
