@@ -40,4 +40,5 @@ pipeline:
                       ls -ltr 
                       df -h
                       free -m 
-                      top
+                      uname -a 
+                      tree
